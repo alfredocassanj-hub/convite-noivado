@@ -1,0 +1,38 @@
+CONVITE DIGITAL — ALFREDO CASSANJE & EUNICE PAQUETE
+
+ESTRUTURA
+- index.html: página principal do convite.
+- css/style.css: visual e adaptação para telemóveis.
+- js/app.js: lista de convidados, códigos, GPS, lembretes e QR Code.
+- assets/samakaka.svg: ilustração decorativa geométrica inspirada em padrões angolanos.
+
+COMO TESTAR NO VS CODE
+1. Extrai o ZIP e abre a pasta convite-noivado no VS Code.
+2. Instala a extensão Live Server, se ainda não estiver instalada.
+3. Clica com o botão direito em index.html e escolhe Open with Live Server.
+4. Acrescenta ao endereço o código de um convidado, por exemplo #K7M2Q.
+
+COMO ADICIONAR CONVIDADOS
+Abre js/app.js e procura CONVIDADOS. Antes do último }; acrescenta uma linha:
+  "NOVO7": ["Nome do Convidado", 1],
+
+Cada código deve ser único. O número representa a quantidade de lugares reservados.
+Guarda o ficheiro e envia a alteração ao GitHub (Commit e Push).
+
+PUBLICAÇÃO
+No GitHub, abre Settings > Pages. Em Build and deployment escolhe Deploy from a branch,
+selecciona a branch main e a pasta /(root), e guarda.
+O endereço previsto é https://alfredocassanj-hub.github.io/convite-noivado/
+
+Cada convidado recebe o mesmo endereço com o seu código no fim:
+https://alfredocassanj-hub.github.io/convite-noivado/#K7M2Q
+
+NOTAS
+- Os lembretes abrem o Google Calendar. O convidado precisa de guardar cada evento
+  e permitir notificações no telemóvel.
+- O GPS procura o endereço do bairro. Para apontar para o portão exacto, preenche
+  COORDENADAS no js/app.js com a latitude e longitude correctas.
+- O QR Code identifica o código do convite. Para evitar que seja usado duas vezes,
+  é necessário conferir e marcar a entrada numa lista à porta.
+- Este site estático guarda nomes e códigos no JavaScript público. Não inclua dados
+  sensíveis; quem consultar o código-fonte pode ver esses dados.
